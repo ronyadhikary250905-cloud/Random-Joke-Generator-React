@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.joke-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #fff1f5, #fce7f3, #fdf2f8);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.joke-card {
+    width: 100%;
+    max-width: 550px;
+    background: #ffffff;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 22px;
+    border: 1px solid #fce7f3;
+    box-shadow: 0 15px 40px rgba(190, 24, 93, 0.10);
+    transition: 0.3s ease;
+}
+
+.joke-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 45px rgba(190, 24, 93, 0.15);
+}
+
+.joke-card h1 {
+    color: #831843;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #9d647d;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+.joke-content {
+    min-height: 180px;
+    padding: 25px 15px;
+    background: linear-gradient(135deg, #fff1f5, #fce7f3);
+    border: 1px solid #fbcfe8;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.category {
+    background: #fbcfe8;
+    color: #9d174d;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.joke-text {
+    color: #4c1d35;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+.delivery {
+    color: #be185d;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.joke-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #ec4899, #db2777);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.joke-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #db2777, #be185d);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(219, 39, 119, 0.25);
+}
+
+.joke-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error {
+    color: #e11d48;
+    font-size: 15px;
+}
+
+@media (max-width: 500px) {
+    .joke-card {
+        padding: 30px 20px;
+    }
+
+    .joke-card h1 {
+        font-size: 23px;
+    }
+
+    .joke-text {
+        font-size: 17px;
+    }
+}
